@@ -8,6 +8,22 @@ import {
 } from 'lucide-react'
 import { apiFetch, API_BASE } from '../App.jsx'
 
+/**
+ * NOTE: DEMO DEPLOYMENT FOR CLIENT PRESENTATION
+ * ---------------------------------------------------------------------------
+ * Freelance project built as Proof of Concept for a Marketing Company serving
+ * the Automobile Industry (client: Skoda Auto India dealerships).
+ * Submitted by: KASARABADA YASHWANTH SAI
+ * Technology Stack: Twilio, ElevenLabs, xAI Grok, FastAPI, React 18
+ * Repository: https://github.com/yashhackz360/MAYA-CALLING-AGENT
+ *
+ * The public deployment (https://maya-calling-agent.vercel.app) exists as a
+ * DEMO FOR CLIENT PRESENTATION. It normally runs with DEMO_MODE=true so visitors
+ * can explore the CRM and submit enquiries without using Twilio/ElevenLabs
+ * credits. Switch to live calls only for presentations (demo_ready_start.bat).
+ * STATUS: the live calling system is currently PAUSED due to compute costs.
+ */
+
 // ── Mini bar chart (replaces sparkline) ──────────────────────────────────────
 function MiniBar({ data, color }) {
   const max = Math.max(...data, 1)
@@ -331,6 +347,27 @@ export default function Dashboard() {
           ))}
         </div>
       )}
+
+      {/* Project note banner: freelance PoC / client demo */}
+      <div style={{
+        background: 'rgba(37,99,235,0.06)', border: '1px solid rgba(37,99,235,0.22)',
+        borderLeft: '4px solid #2563eb', borderRadius: 12, padding: '12px 18px',
+        marginBottom: 16, fontSize: 12.5, lineHeight: 1.6, color: '#334155',
+      }}>
+        <div style={{ fontWeight: 700, color: '#1d4ed8', marginBottom: 2 }}>
+          Note: Freelance project built as Proof of Concept for a Marketing Company serving the Automobile Industry
+        </div>
+        <div>Deployed as a demo for client presentation.</div>
+        <div><strong>Live calling status:</strong> The live calling system is currently paused due to compute costs.</div>
+        <div><strong>Submitted by:</strong> KASARABADA YASHWANTH SAI</div>
+        <div><strong>Technology Stack:</strong> Twilio · ElevenLabs · xAI Grok · FastAPI · React 18</div>
+        <div>
+          <strong>Repository:</strong>{' '}
+          <a href="https://github.com/yashhackz360/MAYA-CALLING-AGENT" target="_blank" rel="noreferrer" style={{ color: '#1d4ed8' }}>
+            https://github.com/yashhackz360/MAYA-CALLING-AGENT
+          </a>
+        </div>
+      </div>
 
       {/* ── Hero ─────────────────────────────────────────────────────────── */}
       <div style={{
