@@ -1,6 +1,6 @@
-# MantaRay AI — Deployment Guide
+# MAYA AI — Deployment Guide
 
-Complete setup guide for running the MantaRay AI calling agent — from fresh clone to live Twilio calls.
+Complete setup guide for running the MAYA AI calling agent — from fresh clone to live Twilio calls.
 
 ---
 

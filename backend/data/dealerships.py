@@ -1,5 +1,5 @@
 """
-dealerships.py — Dealership Intelligence Layer · MantaRay AI · Škoda India
+dealerships.py — Dealership Intelligence Layer · MAYA AI · Škoda India
 
 Provides city-specific dealership data, live-like inventory, and helper
 functions that build rich context strings for injection into the ElevenLabs

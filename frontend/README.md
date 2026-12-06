@@ -1,6 +1,6 @@
-# MantaRay AI — Frontend
+# MAYA AI — Frontend
 
-React 18 + Vite frontend for the MantaRay AI calling agent. Provides the CRM dashboard, lead management, live enquiry feed, call logs, analytics, billing, and the public customer enquiry form.
+React 18 + Vite frontend for the MAYA AI calling agent. Provides the CRM dashboard, lead management, live enquiry feed, call logs, analytics, billing, and the public customer enquiry form.
 
 ---
 
@@ -126,7 +126,7 @@ Import in any page: `import { apiFetch, API_BASE } from '../App.jsx'`
 ### Sidebar
 
 Dark navy sidebar (`#0c1322`) with:
-- Logo mark: Phone icon + "MantaRay AI" / "Škoda Auto India"
+- Logo mark: Phone icon + "MAYA AI" / "Škoda Auto India"
 - Navigation items with Lucide icons and optional badges
 - Agent status card: "Maya — AI Voice Agent · Online & Ready"
 - Logout button (shows current username)
@@ -275,7 +275,7 @@ Standalone page shown when no session exists:
 - Demo credentials shown in footer
 - On success: saves `{ username, role }` to sessionStorage
 - Background: floating animated shapes (`float` keyframe)
-- Footer: "© 2026 House of Mantaray · MantaRay AI"
+- Footer: "© 2026 MAYA AI"
 
 ---
 

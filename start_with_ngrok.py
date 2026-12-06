@@ -79,7 +79,7 @@ def get_localtunnel_url(retries=20, delay=0.5) -> tuple:
 
 def main():
     print("=" * 55)
-    print("  MantaRay AI — tunnel + backend launcher")
+    print("  MAYA AI — tunnel + backend launcher")
     print("=" * 55)
 
     tunnel_proc = None

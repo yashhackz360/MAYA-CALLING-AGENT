@@ -1,6 +1,6 @@
-# MantaRay AI — Backend (FastAPI v3)
+# MAYA AI — Backend (FastAPI v3)
 
-FastAPI backend for the MantaRay AI calling agent. Handles Twilio outbound PSTN calls, relays bidirectional audio to the ElevenLabs Conversational Agent, broadcasts real-time lead events to the CRM dashboard, proxies Twilio recordings, and processes Razorpay payments.
+FastAPI backend for the MAYA AI calling agent. Handles Twilio outbound PSTN calls, relays bidirectional audio to the ElevenLabs Conversational Agent, broadcasts real-time lead events to the CRM dashboard, proxies Twilio recordings, and processes Razorpay payments.
 
 ---
 
@@ -108,7 +108,7 @@ FastAPI application entry point. Contains:
 
 ```python
 # App startup
-app = FastAPI(title="MantaRay AI — Škoda Customer Care Agent API", version="3.0.0")
+app = FastAPI(title="MAYA AI — Škoda Customer Care Agent API", version="3.0.0")
 app.include_router(twilio_router)
 
 # CRM WebSocket — broadcasts new_lead events to all connected dashboard clients

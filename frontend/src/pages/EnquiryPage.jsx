@@ -266,7 +266,7 @@ export default function EnquiryPage() {
             </h1>
 
             <p className="eq-hero-desc">
-              Powered by House of MantaRay's conversational AI, Maya understands your
+              Powered by conversational AI, Maya understands your
               preferences, recommends the perfect Škoda, and guides you through every
               step of your ownership journey.
             </p>
@@ -290,7 +290,6 @@ export default function EnquiryPage() {
             </div>
 
             <div className="eq-brand-footer">
-              <span className="eq-hom-badge"><Sparkles size={10} /> House of MantaRay</span>
             </div>
           </div>
         </div>
@@ -304,7 +303,7 @@ export default function EnquiryPage() {
             </div>
             <div>
               <h2 className="eq-card-title">Enquire Now</h2>
-              <p className="eq-card-sub">with MAYA AI · Powered by House of MantaRay</p>
+              <p className="eq-card-sub">with MAYA AI</p>
             </div>
           </div>
 

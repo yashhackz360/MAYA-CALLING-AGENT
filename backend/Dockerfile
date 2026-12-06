@@ -1,10 +1,10 @@
-# ─── MantaRay AI Backend — Production Dockerfile ──────────────────────────────
+# ─── MAYA AI Backend — Production Dockerfile ──────────────────────────────
 # Stack: FastAPI + Uvicorn + Twilio + ElevenLabs relay
 # Python 3.13 slim — audioop-lts handles µ-law PCM transcoding
 
 FROM python:3.13-slim
 
-LABEL maintainer="MantaRay AI"
+LABEL maintainer="MAYA AI"
 LABEL description="Škoda Auto India — AI Calling Agent Backend"
 LABEL version="3.0.0"
 

@@ -56,7 +56,7 @@ function Sidebar({ activeCalls, user, onLogout, isOpen }) {
         <div className="logo-mark">
           <div className="logo-icon"><Phone size={18} color="#fff" /></div>
           <div>
-            <div className="logo-text">MantaRay AI</div>
+            <div className="logo-text">MAYA AI</div>
             <div className="logo-sub">Škoda Auto India</div>
           </div>
         </div>
@@ -123,7 +123,7 @@ function TopBar({ sidebarOpen, onToggleSidebar }) {
     return () => window.removeEventListener('popstate', handler)
   }, [])
 
-  const meta = PAGE_META[path] || { title: 'MantaRay AI', subtitle: '' }
+  const meta = PAGE_META[path] || { title: 'MAYA AI', subtitle: '' }
   const now = new Date().toLocaleString('en-IN', {
     weekday: 'short', day: 'numeric', month: 'short',
     hour: '2-digit', minute: '2-digit'

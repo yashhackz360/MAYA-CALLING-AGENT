@@ -436,7 +436,7 @@ export default function Billing() {
         key: rzpKey,
         amount: order.amount,
         currency: order.currency,
-        name: 'MantaRay AI',
+        name: 'MAYA AI',
         description: invoice.description,
         order_id: order.id,
         handler: async (response) => {

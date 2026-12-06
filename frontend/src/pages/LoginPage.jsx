@@ -55,7 +55,7 @@ export default function LoginPage({ onLogin }) {
             <Phone size={28} color="#fff" />
           </div>
           <h1 className="login-brand-title">Maya : AI Calling Agent</h1>
-          <p className="login-brand-sub">Powered by House of MantaRay</p>
+          <p className="login-brand-sub">Škoda Auto India</p>
 
           <div className="login-features">
             <div className="login-feature-item">

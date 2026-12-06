@@ -1,5 +1,5 @@
 """
-MantaRay AI — Škoda Customer Care Agent — FastAPI Backend (v3)
+MAYA AI — Škoda Customer Care Agent — FastAPI Backend (v3)
 Path A only: Twilio outbound calling + ElevenLabs Conversational Agent.
 All browser-simulation (Path B) endpoints have been removed.
 """
@@ -60,7 +60,7 @@ except ImportError:
 DEMO_MODE = os.getenv("DEMO_MODE", "false").lower() in ("1", "true", "yes")
 
 app = FastAPI(
-    title="MantaRay AI — Škoda Customer Care Agent API",
+    title="MAYA AI — Škoda Customer Care Agent API",
     version="3.0.0",
     description="Škoda Auto India AI calling agent — Twilio + ElevenLabs"
 )
@@ -158,7 +158,7 @@ async def broadcast_new_lead(lead: dict):
 def root():
     return {
         "status": "ok",
-        "service": "MantaRay AI — Škoda Customer Care Agent",
+        "service": "MAYA AI — Škoda Customer Care Agent",
         "version": "3.0.0",
         "mode": "Twilio + ElevenLabs"
     }

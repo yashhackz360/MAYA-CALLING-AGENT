@@ -1,5 +1,5 @@
 """
-In-memory lead store — MantaRay AI · Škoda India Customer Data.
+In-memory lead store — MAYA AI · Škoda India Customer Data.
 Three primary demo leads (Priya / Pooja / Dia) cover the three language modes
 (English / Hindi / Hinglish). Background leads fill out the CRM.
 """

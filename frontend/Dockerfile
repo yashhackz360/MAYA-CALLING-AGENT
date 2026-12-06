@@ -1,9 +1,9 @@
-# ─── MantaRay AI Frontend — Multi-Stage Dockerfile ───────────────────────────
+# ─── MAYA AI Frontend — Multi-Stage Dockerfile ───────────────────────────
 
 # Stage 1: Build
 FROM node:20-alpine AS builder
 
-LABEL maintainer="MantaRay AI Team"
+LABEL maintainer="MAYA AI Team"
 LABEL description="Real Estate AI Calling Agent — React Frontend"
 
 WORKDIR /app

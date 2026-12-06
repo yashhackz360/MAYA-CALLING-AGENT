@@ -13,7 +13,7 @@ import { apiFetch, API_BASE } from '../App.jsx'
  * ---------------------------------------------------------------------------
  * Freelance project built as Proof of Concept for a Marketing Company serving
  * the Automobile Industry (client: Skoda Auto India dealerships).
- * Submitted by: KASARABADA YASHWANTH SAI
+ * Developed by: KASARABADA YASHWANTH SAI
  * Technology Stack: Twilio, ElevenLabs, xAI Grok, FastAPI, React 18
  * Repository: https://github.com/yashhackz360/MAYA-CALLING-AGENT
  *
@@ -359,7 +359,7 @@ export default function Dashboard() {
         </div>
         <div>Deployed as a demo for client presentation.</div>
         <div><strong>Live calling status:</strong> The live calling system is currently paused due to compute costs.</div>
-        <div><strong>Submitted by:</strong> KASARABADA YASHWANTH SAI</div>
+        <div><strong>Developed by:</strong> KASARABADA YASHWANTH SAI</div>
         <div><strong>Technology Stack:</strong> Twilio · ElevenLabs · xAI Grok · FastAPI · React 18</div>
         <div>
           <strong>Repository:</strong>{' '}
